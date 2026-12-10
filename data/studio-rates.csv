@@ -1,0 +1,5 @@
+room_id,room_name,max_capacity,hourly_rate_usd,included_backline
+RM-A,The Vault (Live Room),12,55.00,Full PA + 5-Piece Drum Kit + 2 Guitar Amps
+RM-B,B-Side Studio,6,35.00,Compact PA + Drum Shell Pack + Bass Amp
+RM-C,Isolation Booth 1,2,20.00,Vocal Condenser Mic + Studio Monitors
+RM-D,Showcase Stage,25,85.00,Full Concert PA + Stage Lighting + Backline
